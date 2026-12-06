@@ -1,14 +1,24 @@
+
 # Azure Cloud Labs
 
-Hands-on labs I built and documented on Microsoft Azure. Each lab has its own folder with step-by-step documentation and screenshots.
+Hands-on projects and lab exercises I completed using Microsoft Azure. Each repository contains its own documentation, implementation details, and screenshots.
 
-| Lab | What I did | Folder |
+## Labs
+
+| Lab | Description | Repository |
 |---|---|---|
-| Azure Virtual Machine and IIS Web Hosting | Deployed a Windows VM, accessed it through Remote Desktop (RDP), installed the IIS role, and hosted a personal HTML/CSS website reachable through the VM's public IP address. | [01-vm-iis-web-hosting](./01-vm-iis-web-hosting) |
-| Azure Automation: VM Shutdown Runbook | Created an Automation account and a graphical runbook that deallocates a VM to avoid paying for idle compute. Tested it in the Azure Test pane and linked a schedule set to Philippine Time (UTC+8). | [02-automation-vm-shutdown](./02-automation-vm-shutdown) |
-| Azure Virtual Network Lab | Configured a virtual network with subnets and route tables. | [03-vnet-subnet-lab](./03-vnet-subnet-lab) |
-| PacketYarn | Built a messaging website hosted on an Azure VM, with messages stored in Firebase Firestore. | [04-packetyarn](./04-packetyarn) |
+| Azure VM and IIS Web Hosting | Deployed a Windows VM, configured IIS, and hosted a personal website. | [View Repository](https://github.com/rabluisbaltazar04-stack/Azure-VM-IIS-Web-Hosting-Copy) |
+| Azure Automation: VM Shutdown | Created an Automation Account and runbook to automatically deallocate a VM. | [View Repository](https://github.com/rabluisbaltazar04-stack/Azure-Automation-VM-Shutdown) |
+| Azure Virtual Networking | Configured Azure Virtual Networks, subnets, and route tables. | [View Repository](https://github.com/rabluisbaltazar04-stack/Azure-Virtual-Networking) |
+| PacketYarn | Built a messaging website hosted on an Azure VM with Firebase Firestore. | [View Repository](PASTE-PACKETYARN-LINK-HERE) |
 
-## Tools
+## Tools and Technologies
 
-Microsoft Azure (Virtual Machines, Virtual Networks, Subnets, Automation Accounts, Runbooks, Schedules), Windows Server and IIS, Firebase Firestore, GitHub
+- Microsoft Azure
+- Azure Virtual Machines
+- Azure Virtual Networks
+- Azure Automation
+- Windows Server
+- IIS
+- Firebase Firestore
+- GitHub
